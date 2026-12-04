@@ -1,0 +1,47 @@
+[
+ {
+  "bundle": "synth-synthesized-operator-2026-11-29",
+  "seal": "OMEGA-000000949",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T16:57:33Z",
+  "sealed_merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+  "root_matches": true,
+  "study_verdict": "PARTIAL"
+ },
+ {
+  "bundle": "prs-pure-rsi-genesis-2026-11-29",
+  "seal": "OMEGA-000000947",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T16:52:14Z",
+  "sealed_merkle_root": "c0ebb3101b4b9f3961a0a1fdeccfac4daed04d65bf0057d693b3f8afd9e2516d",
+  "root_matches": true,
+  "study_verdict": "NOT_SUPPORTED"
+ },
+ {
+  "bundle": "meta-meta-recursive-improvement-2026-11-29",
+  "seal": "OMEGA-000000937",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T14:42:20Z",
+  "sealed_merkle_root": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+  "root_matches": true,
+  "study_verdict": "META_RECURSIVE_IMPROVEMENT_PARTIAL"
+ },
+ {
+  "bundle": "meta-e135-order-2026-12-01",
+  "seal": "OMEGA-000001363",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T01:44:31Z",
+  "sealed_merkle_root": "48aefaaeedb3ec1cd3a8709aa589ed76d3afdbc3672863813fb38f1a2d6c60bf",
+  "root_matches": true,
+  "study_verdict": "META_VIEW_ORDER_SUPPORTED"
+ },
+ {
+  "bundle": "iop-inheritance-organism-2026-11-29",
+  "seal": "OMEGA-000000924",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-29T13:45:18Z",
+  "sealed_merkle_root": "6301f3a4bff909da806dee662877586b2ac6514f430913e7e9875c3a09e88cc3",
+  "root_matches": true,
+  "study_verdict": "CUMULATIVE_INHERITANCE_ORGANISM_SUPPORTED"
+ }
+]

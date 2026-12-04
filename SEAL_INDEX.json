@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "synth-synthesized-operator-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/synth-synthesized-operator-2026-11-29/",
+   "decision_id": "fd_45980a2af08a4daab15f9e0e",
+   "ip_flagged": 0,
+   "merkle_root": "7836d5acae98515273a13d267e0e418cd8b036ebac19505304956b94efe54bf9",
+   "seal_label": "OMEGA-000000949",
+   "seal_number": 949,
+   "sealed_at": "2026-11-29T16:57:33Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_synth_offline.py: exit 0 \u00b7 }"
+  },
+  "prs-pure-rsi-genesis-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/prs-pure-rsi-genesis-2026-11-29/",
+   "decision_id": "fd_48a2e16513f44d0eae04d184",
+   "ip_flagged": 0,
+   "merkle_root": "c0ebb3101b4b9f3961a0a1fdeccfac4daed04d65bf0057d693b3f8afd9e2516d",
+   "seal_label": "OMEGA-000000947",
+   "seal_number": 947,
+   "sealed_at": "2026-11-29T16:52:14Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_prs_offline.py: exit 0 \u00b7 }"
+  },
+  "meta-meta-recursive-improvement-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/meta-meta-recursive-improvement-2026-11-29/",
+   "decision_id": "fd_36258817540844e1ace79829",
+   "ip_flagged": 0,
+   "merkle_root": "c23b435ccac56b1ac282be51d694000f65415054c6681e8525e85e9b49299626",
+   "seal_label": "OMEGA-000000937",
+   "seal_number": 937,
+   "sealed_at": "2026-11-29T14:42:20Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_meta_offline.py: exit 0 \u00b7 }"
+  },
+  "meta-e135-order-2026-12-01": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/meta-e135-order-2026-12-01/",
+   "decision_id": "fd_aee733a982c94af3bfc03726",
+   "ip_flagged": 0,
+   "merkle_root": "48aefaaeedb3ec1cd3a8709aa589ed76d3afdbc3672863813fb38f1a2d6c60bf",
+   "restored_from_signed_seal": true,
+   "seal_label": "OMEGA-000001363",
+   "seal_number": 1363,
+   "sealed_at": "2026-12-01T01:44:31Z",
+   "verdict": "ALLOWED",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)"
+  },
+  "iop-inheritance-organism-2026-11-29": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/iop-inheritance-organism-2026-11-29/",
+   "decision_id": "fd_0d4ea5f3c6da465cb3c8a4a2",
+   "ip_flagged": 0,
+   "merkle_root": "6301f3a4bff909da806dee662877586b2ac6514f430913e7e9875c3a09e88cc3",
+   "seal_label": "OMEGA-000000924",
+   "seal_number": 924,
+   "sealed_at": "2026-11-29T13:45:18Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_iop_offline.py: exit 0 \u00b7 }"
+  }
+ }
+}
